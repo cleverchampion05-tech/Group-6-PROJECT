@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="GROUP 6 FLOWCHART 3"/>
+        <attribute name="authors" value="Jalloh"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 01:38:40 am"/>
+        <attribute name="created" value="SmFsbG9oO0RFU0tUT1AtMjM2UkxNNjsyMDI2LTEyLTA1OzAxOjIyOjE1IGFtOzI5NTE="/>
+        <attribute name="edited" value="SmFsbG9oO0RFU0tUT1AtMjM2UkxNNjsyMDI2LTEyLTA1OzAxOjM4OjQwIGFtOzE7MzA2NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;DISEASES DETECTION&quot;" newline="True"/>
+            <declare name="CROP" type="String" array="False" size=""/>
+            <declare name="SPOT" type="Integer" array="False" size=""/>
+            <declare name="LENGTH" type="Integer" array="False" size=""/>
+            <declare name="SYMPTOMS" type="Integer" array="False" size=""/>
+            <output expression="&quot;ENTER THE TYPE OF CROP&quot;" newline="True"/>
+            <input variable="CROP"/>
+            <output expression="&quot;SCAN TO VIEW THE AMOUNT OF SPOT IN THE LEAVES AND THE LENGTH OF IT&quot;" newline="True"/>
+            <input variable="SPOT"/>
+            <input variable="LENGTH"/>
+            <assign variable="SYMPTOMS" expression="SPOT / LENGTH"/>
+            <output expression="SYMPTOMS" newline="True"/>
+            <if expression="SYMPTOMS &gt; 10">
+                <then>
+                    <output expression="&quot;CROP IS AFFECTED BY DISEASE&quot;" newline="True"/>
+                    <output expression="&quot;CONSULT ALERT EXTENTION OFFICER&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;CROP IS NOT AFFECTED BY DISEASE&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
