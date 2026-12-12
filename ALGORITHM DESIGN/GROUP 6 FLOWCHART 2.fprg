@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="GROUP 6 FLOWCHART 2"/>
+        <attribute name="authors" value="Jalloh"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 01:19:34 am"/>
+        <attribute name="created" value="SmFsbG9oO0RFU0tUT1AtMjM2UkxNNjsyMDI2LTEyLTA1OzEyOjQyOjA5IGFtOzI5NTg="/>
+        <attribute name="edited" value="SmFsbG9oO0RFU0tUT1AtMjM2UkxNNjsyMDI2LTEyLTA1OzAxOjE5OjM0IGFtOzE7MzA2Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;SMART FARMING&quot;" newline="True"/>
+            <declare name="CROP" type="String" array="False" size=""/>
+            <declare name="DATE" type="String" array="False" size=""/>
+            <declare name="LOCATION" type="String" array="False" size=""/>
+            <declare name="RAINFALL" type="Integer" array="False" size=""/>
+            <declare name="MOISTURE" type="Integer" array="False" size=""/>
+            <declare name="TEMPERATURE" type="Integer" array="False" size=""/>
+            <declare name="ADVISE" type="Integer" array="False" size=""/>
+            <output expression="&quot;ENTER THE TYPE OF CROP&quot;" newline="True"/>
+            <input variable="CROP"/>
+            <output expression="&quot;ENTER THE PLANTING DATE&quot;" newline="True"/>
+            <input variable="DATE"/>
+            <output expression="&quot;ENTER MOISTURE&quot;" newline="True"/>
+            <input variable="MOISTURE"/>
+            <if expression="MOISTURE &gt; 3">
+                <then>
+                    <output expression="&quot;MIN MOISTURE&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;MAX MOISTURE&quot;" newline="True"/>
+                </else>
+            </if>
+            <output expression="&quot;ENTER RAINFALL&quot;" newline="True"/>
+            <input variable="RAINFALL"/>
+            <if expression="RAINFALL &gt; 60">
+                <then>
+                    <output expression="&quot;MAX RAINFALL&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;MIN RAINFALL&quot;" newline="True"/>
+                </else>
+            </if>
+            <output expression="&quot;ENTER THE CURRENT TEMPERATURE&quot;" newline="True"/>
+            <input variable="TEMPERATURE"/>
+            <if expression="TEMPERATURE &gt; 50">
+                <then>
+                    <output expression="&quot;HEAT&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;COLD&quot;" newline="True"/>
+                </else>
+            </if>
+            <assign variable="ADVISE" expression="RAINFALL + TEMPERATURE / 2"/>
+            <output expression="ADVISE" newline="True"/>
+            <output expression="&quot;IF RESULT IS GREATER THAN 55, YOU'RE ALL SET TO PLANT, BUT IF NOT, PLEASE WAIT FOR A WEEK AND TRY AGAIN&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

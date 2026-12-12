@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="GROUP 6 FLOWCHART 1"/>
+        <attribute name="authors" value="Jalloh"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 10:25:39 pm"/>
+        <attribute name="created" value="SmFsbG9oO0RFU0tUT1AtMjM2UkxNNjsyMDI2LTEyLTA1OzEyOjExOjI1IGFtOzI5NTI="/>
+        <attribute name="edited" value="SmFsbG9oO0RFU0tUT1AtMjM2UkxNNjsyMDI2LTEyLTA1OzEwOjI1OjM5IHBtOzI7MzA4NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="USERNAME" type="String" array="False" size=""/>
+            <declare name="PASSWORD" type="String" array="False" size=""/>
+            <declare name="CHOICE" type="Integer" array="False" size=""/>
+            <output expression="&quot;WELCOME TO AGRISMART SL&quot;" newline="True"/>
+            <output expression="&quot;ENTER USERNAME&quot;" newline="True"/>
+            <input variable="USERNAME"/>
+            <output expression="&quot;ENTER PASSWORD&quot;" newline="True"/>
+            <input variable="PASSWORD"/>
+            <output expression="&quot;MAKE A CHOICE ON WHAT INFORMATION YOU WANT TO FIND OUT&quot;" newline="True"/>
+            <output expression="&quot;CHOICE 1 IS SMART FARMING, CHOICE 2 IS CROP DISEASE, CHOICE 3 IS PRICE FIXING&quot;" newline="True"/>
+            <input variable="CHOICE"/>
+            <if expression="CHOICE = 1">
+                <then>
+                    <output expression="&quot;SMART FARMING&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="CHOICE = 2">
+                        <then>
+                            <output expression="&quot;CROP DISEASE&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="CHOICE = 3">
+                                <then>
+                                    <output expression="&quot;PRICE FIXING&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="CHOICE &gt; 3">
+                                        <then>
+                                            <output expression="&quot;INVALID CHOICE&quot;" newline="True"/>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;TRY AGAIN&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;SAVE RECORD&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
